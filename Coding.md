@@ -1,8 +1,8 @@
 
 ## Coding
-
-(```
 csharp 
+```
+
 using System;
 
 public class Program
@@ -23,7 +23,7 @@ public class Program
         }
     }
 }
- ```)
+ ```
 
 2.Output :
 
