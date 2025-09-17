@@ -8,7 +8,7 @@
 
 ---
 
-## Garbage Collection
+## Garbage Collection-
 
 **Q:** Explain how .NET GC works.
 **A:** Generations, LOH (large object heap).
