@@ -1,8 +1,8 @@
 
 ## Coding
 1. output : 
-
-`using System;
+(```csharp 
+using System;
 
 public class Program
 {    
@@ -22,7 +22,7 @@ public class Program
         }
     }
 }
-`
+ ```)
 
 2.Output :
 
