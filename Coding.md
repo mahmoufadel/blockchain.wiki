@@ -1,6 +1,6 @@
 
 ## Coding
-csharp 
+1.  
 ```
 
 using System;
@@ -27,7 +27,11 @@ public class Program
 
 2.Output :
 
-`
+```
+using System;
+
+public class Program
+{ 
 public static void Main(string[] args)
 {
     int[] array = { 3, 0, 2, 5, -1, 4, 1 };
@@ -55,5 +59,5 @@ public static void Main(string[] args)
         Console.Write(aa + " ");
     Console.Write("\n");
 }
-
-`
+}
+```
