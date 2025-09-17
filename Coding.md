@@ -1,32 +1,30 @@
 
 ## Coding
-output : 
+1. output : 
 
-`using System;`
+`using System;
 
-`public class Program`
-`{`
-    `// Recursive function to return nth Fibonacci number`
-    `public static int Function(int n)`
-    `{`
-        `if (n <= 1) `
-            `return n;   // Base case: Fib(0) = 0, Fib(1) = 1`
-        `return Function(n - 1) + Function(n - 2);`
-    `}`
+public class Program
+{    
+    public static int Function(int n)
+    {
+        if (n <= 1) 
+            return n;  
+        return Function(n - 1) + Function(n - 2);
+    }
 
-    `public static void Main(string[] args)`
-    `{`
-        `int n = 10; // Example: print first 10 Fibonacci numbers`
+    public static void Main(string[] args)
+    {
+        int n = 10;        
+        for (int i = 0; i < n; i++)
+        {
+            Console.Write(Function(i) + " ");
+        }
+    }
+}
+`
 
-        `Console.WriteLine($"First {n} Fibonacci numbers:");`
-        `for (int i = 0; i < n; i++)`
-        `{`
-            `Console.Write(Function(i) + " ");`
-        `}`
-    `}`
-`}`
-
-Output :
+2.Output :
 
 `
 public static void Main(string[] args)
