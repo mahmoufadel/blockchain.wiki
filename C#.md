@@ -2,7 +2,7 @@
 
 ## Clean Code
 
-*Q:* What does clean code mean to you?
+Q: What does clean code mean to you?
 *A:* Patterns, writing tests, clarifying requirements.
 *Notes:* Good practical focus, but missed readability and maintainability.
 
