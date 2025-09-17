@@ -191,7 +191,8 @@
 **Notes:** Understandable, with minor improvement needed.
 
 ## Coding
-Output 
+Output :
+
 `
 public static void Main(string[] args)
 {
@@ -220,4 +221,5 @@ public static void Main(string[] args)
         Console.Write(aa + " ");
     Console.Write("\n");
 }
+
 `
