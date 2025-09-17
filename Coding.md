@@ -62,3 +62,33 @@ public class Program
 }
 
 ```
+
+3.Where 
+```
+using System;
+using System.Collections.Generic;
+
+public static class MyLinq
+{
+    // Extension method for IEnumerable<T>
+    public static IEnumerable<T> Where<T>(this IEnumerable<T> source, Func<T, bool> predicate)
+    {
+        if (source == null) throw new ArgumentNullException(nameof(source));
+        if (predicate == null) throw new ArgumentNullException(nameof(predicate));
+
+        return WhereIterator(source, predicate);
+    }
+
+    // Iterator method for deferred execution
+    private static IEnumerable<T> WhereIterator<T>(IEnumerable<T> source, Func<T, bool> predicate)
+    {
+        foreach (T item in source)
+        {
+            if (predicate(item))
+            {
+                yield return item; // deferred execution
+            }
+        }
+    }
+}
+```
