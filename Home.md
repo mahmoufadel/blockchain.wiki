@@ -190,7 +190,8 @@
 **A:** Good enough, but not perfect.
 **Notes:** Understandable, with minor improvement needed.
 
-# Tell me out for this code 
+## Coding
+Output 
 `
 public static void Main(string[] args)
 {
