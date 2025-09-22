@@ -92,3 +92,31 @@ public static class MyLinq
     }
 }
 ```
+4. LinqExercise :: How many times IsEven/DoNothing fns called ?
+
+```
+void LinqExercise()
+    {
+        List<int> numbers = new List<int> {8, 2, 3, 4, 5, 6 };
+
+        var result = numbers
+            .Where(IsEven)         
+            .Select(DoNothing)           
+            .Take(2); 
+
+        Console.WriteLine("Final Result: " + string.Join(", ", result));
+    }
+
+     bool IsEven(int n)
+    {
+        Console.WriteLine($"IsEven executed for {n}");
+        return n % 2 == 0;
+    }
+
+     int DoNothing(int n)
+    {
+        Console.WriteLine($"nothing executed for {n}");
+        return n ;
+    }
+
+```
