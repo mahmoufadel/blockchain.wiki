@@ -120,3 +120,34 @@ void LinqExercise()
     }
 
 ```
+
+5. Given an array of integers, find the integer that has the highest odd repetition count. 
+" Take the following array as an example. What is the expected output? 
+[4,1,2,3,4,3,2,3,2,3] 
+```
+public static int GetHighestOddRepeatedCount(int[] numbers)
+{
+    Dictionary<int, int> counts = new Dictionary<int, int>();
+   
+    foreach (var n in numbers)
+    {
+        if (!counts.ContainsKey(n))
+            counts[n] = 1;
+        else
+            counts[n]++;
+    }
+
+    int highestOddCount = 0;    
+    foreach (var pair in counts)
+    {
+        int count = pair.Value;
+        if (count % 2 != 0 && count > highestOddCount)
+        {
+            highestOddCount = count;
+        }
+    }
+    return highestOddCount; 
+}
+
+
+```
